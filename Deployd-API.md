@@ -5,19 +5,7 @@ Při inicializaci aplikace je potřeba ze serverové části získat řadu potř
 
 Z tohoto důvodu je lepší rozšířit si základní API kolekce *Account*, konkrétně pro operaci **GET**, o spojení několika tabulek následujícím způsobem:
 
-    `
-dpd.payment.get({accountInitiator: this.id}, function(result){
-   this.outcomingPayments = result; 
-});
-
-dpd.payment.get({accountReciever: this.id}, function(result){
-   this.incomingPayments = result; 
-});
-
-dpd.request.get({accountInitiator: this.id}, function(result){
-   this.outgoingRequest = result; 
-});
-
-dpd.request.get({accountReciever: this.id}, function(result){
-   this.incomingRequest = result; 
-});    `
+      dpd.payment.get({accountInitiator: this.id}, function(result){
+        this.outcomingPayments = result; 
+      });
+     
